@@ -1,4 +1,7 @@
-| File      | Result | Screenshot     |
-| :---        |    :----:   |          ---: |
-| Header      | Title       | Here's this   |
-| Paragraph   | Text        | And more      |
+| Page Element | Action | Expected Result | Pass/Fail
+-- | -- | -- | -- |
+     |
+| :---        |    :----:   |          ---: | ---: |
+| First Element      | Click       | goes to homepage   | Pass |
+| First Element      | Click       | goes to homepage   | Pass |
+
