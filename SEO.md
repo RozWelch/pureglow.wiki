@@ -2,7 +2,7 @@
 SEO techniques were used to ensure the site ranks highly in search engine results
 ## Keywords
 Both short tail and long tail keywords were carefully selected for the site. Keywords were selected by researching data available on keyword volume and competition using [wordtracker.com](https://www.wordtracker.com/)
-The most relevant keywords have been added to the site's meta-keywords and meta-description. These keywords have also been included in site content across the site.
+The most relevant keywords have been added to the site's meta-keywords and meta-description. These keywords have also been included in site content across the site:
 Pure Glow, skincare, moisturiser, face moisturiser, body moisturiser, skin cleanser, skin care products, organic skin care products
 Pure skin care, Kind to your skin, natural skin care range, nourish your skin
 
