@@ -194,6 +194,20 @@
 | Checkout Success Page |   |   |  
 | Order Confirmation info | Displayed | Displays order details | Pass |
 | 'Back to our products' button | Click | Redirect to Products page | Pass |
+| Profile Page |   |   |  
+| Profile Page access | Access | If a user tries enter the profile page with out logged in, they are directed to the sign in page | Pass |
+| Form fields | On load | Form is pre-populated with user info (if previously saved) | Pass |
+| All profile fields | Leave blank | On submit - form submits | Pass |
+| All profile fields | Whitespace entered | On submit - form submits | Pass |
+| All profile fields | Filled in correctly | On submit - form submits | Pass |
+| 'Update Information' button | Click | Form submits | Pass |
+| 'Update Information' button | Click | Success message - confirming profile successfully updated | Pass |
+| Previous order number | Click | Redirect to previous order page | Pass |
+| Previous order page |   |   |  
+| Information Displayed | Displayed | All previous order info displayed correctly | Pass |
+| Message | On load | Previous order info message appears | Pass |
+| 'Back to Profile' button | Click | Redirect to profile page | Pass |
+
 
 
 
