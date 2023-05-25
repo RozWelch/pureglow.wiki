@@ -33,29 +33,24 @@
 | 'Face' dropdown-cleansers | Click | Opens Face-cleansers products | Pass |
 | 'Face' dropdown-Masks and treatments | Click | Opens Face-masks and treatments products | Pass |
 | 'Face' dropdown-all face | Click | Opens all Face products | Pass |
-
-
-
-
-
-
-
-Hamburger Menu | Responsive | Displayed when screen size is smaller size devices | Pass
-Home Link | Click | Redirect to home | Pass
-  |   | (Only displays when screen size reduces to medium size | Pass
-Footer |   |   |  
-Social Media Icon Links | Click | Open correct location in new tab | Pass
-Newsletter Email field | Insert incorrect/empty format | On submit: form won't submit | Pass
-Newsletter Email field | Insert incorrect/empty format | Error message displays | Pass
-Subscribe Button | Click | Form submit | Pass
-Subscribe Button | Click | Message appears saying Thank You for subscribing! | Pass
-Home Decor Link | Click | Open Home Decor Page | Pass
-Interior Design Services Link | Click | Open Interior Design Services Page | Pass
-Contact Link | Click | Open Contact Page | Pass
-Client Testimonials Link | Click | Open Testimonials Page | Pass
-Privacy Policy Link | Click | Open Privacy Policy Page in new tab | Pass
-Sponsor Image Links | Click | Open correct location in new tab | Pass
-
+| 'Body' dropdown-moisturiser | Click | Opens Body-moisturisers products | Pass |
+| 'Body' dropdown-Bath and Shower | Click | Opens Body-Bath and shower products | Pass |
+| 'Body' dropdown-All body | Click | Opens All Body products | Pass |
+| 'Organic' dropdown-face | Click | Opens Organic-face products | Pass |
+| 'Organic' dropdown-body | Click | Opens Organic-body products | Pass |
+| 'Organic' dropdown-all organic | Click | Opens All Organic products | Pass |
+| 'How To' | Click | Opens All 'How To' Articles | Pass |
+| Hamburger Menu | Responsive | Displayed when screen size is smaller size devices | Pass |
+| Home Link -only on smaller size devices | Click | Redirects to home | Pass |
+| Footer |   |   |  
+| Social Media Icons | Click | Open correct link in new tab | Pass |
+| Newsletter Email field | Insert incorrect/empty format | On submit: form won't submit | Pass |
+| Newsletter Email field | Insert incorrect/empty format | Error message displayed | Pass |
+| Subscribe Button | Click | Form submit | Pass |
+| Subscribe Button | Click | 'Thank You for subscribing!' message displayed | Pass |
+| 'Our Products' link | Click | Opens products page | Pass |
+| 'Terms & Conditions' Link | Click | Opens Terms & Conditions page | Pass |
+| Privacy Policy Link | Click | Open privacy policy page in new tab | Pass |
 
 
 
