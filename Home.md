@@ -1,3 +1,5 @@
+Manual Testing
+Site Navigation
 | Page Element | Action | Expected Result | Pass/Fail  |
 | -- | -- | -- | -- |
 | First Element      | Click       | goes to homepage   | Pass |
