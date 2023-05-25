@@ -15,39 +15,21 @@
 | 'My Account' (only show if logged in user) Logout link      | Click       | Opens Log out page   | Pass |
 | 'Shopping bag icon'| Click       | Opens Shopping bag page   | Pass |
 |Mobile Header Navigation |   |   |  
-| Search icon | Click | Opens search box | Pass
-| Search bar Function | Enter text and click the search icon | Searches the title and description for the text | Pass
-| 'My Account' Dropdown | Click | Opens dropdown menu | Pass
-| 'My Account' (only show if logged out) Sign Up Link | Click | Opens to Sign Up page | Pass
-| 'My Account' (only show if logged in user) Login Link | Click | Opens to login page | Pass
+| Search icon | Click | Opens search box | Pass |
+| Search bar Function | Enter text and click the search icon | Searches the title and description for the text | Pass |
+| 'My Account' Dropdown | Click | Opens dropdown menu | Pass |
+| 'My Account' (only show if logged out) Sign Up Link | Click | Opens to Sign Up page | Pass |
+| 'My Account' (only show if logged out user) Login Link | Click | Opens to login page | Pass |
+| 'My Account' (only show if logged in user) Product Management | Click | Opens to Product Management page | Pass |
+| 'My Account' (only show if logged in user) My profile | Click | Opens My Profile page | Pass |
+| 'My Account' (only show if logged in user) My wishlist | Click | Opens wishlist page | Pass |
+| 'My Account' (only show if logged in user) Logout | Click | Opens logout page | Pass |
+| 'Shopping bag icon'| Click | Opens Shopping bag page | Pass
+| Main Nav |   |   |  
 
-Home Decor Management Link | Click | Redirect to add_product page | Pass
-  |   | (Only visible if superuser in session) | Pass
-Design Service Management Link | Click | Redirect to add_service page | Pass
-  |   | (Only visible if superuser in session) | Pass
-Previous Project Management Link | Click | Redirect to add_project_image page | Pass
-  |   | (Only visible if superuser in session) | Pass
-Enquiries Link | Click | Redirect to enquiries_dashboard page | Pass
-  |   | (Only visible if superuser in session) | Pass
-My Profile Link | Click | Redirect to user profile page | Pass
-  |   | (Only visible if user in session) | Pass
-Logout Link | Click | Redirect to logout confirm page | Pass
-  |   | (Only visible if user in session) | Pass
-Bag Link | Click | Redirect to bag page | Pass
-  |   |   |  
-Main Nav |   |   |  
-Home Decor Dropdown | Click | Open Home Decor dropdown | Pass
-All Link | Click | Redirect all products page | Pass
-Sofas Link | Click | Redirect to prints page filtered to sofas | Pass
-Chairs Link | Click | Redirect to prints page filtered to chairs | Pass
-Tables Link | Click | Redirect to prints page filtered to tables | Pass
-Lighting Link | Click | Redirect to prints page filtered to lighting | Pass
-Textiles Link | Click | Redirect to prints page filtered to textiles | Pass
-Interior Design Services Link | Click | Open Interior Design Services Page | Pass
-Interior Design Projects Link | Click | Open Interior Design Projects Page | Pass
-Testimonials Link | Click | Open Testimonials Page | Pass
-Contact Link | Click | Open Contact Page | Pass
-Hamburger Menu | Responsive | Display when screen size reduces to medium size | Pass
+
+
+Hamburger Menu | Responsive | Displayed when screen size is smaller size devices | Pass
 Home Link | Click | Redirect to home | Pass
   |   | (Only displays when screen size reduces to medium size | Pass
 Footer |   |   |  
