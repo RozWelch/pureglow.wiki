@@ -24,8 +24,19 @@
 | 'My Account' (only show if logged in user) My profile | Click | Opens My Profile page | Pass |
 | 'My Account' (only show if logged in user) My wishlist | Click | Opens wishlist page | Pass |
 | 'My Account' (only show if logged in user) Logout | Click | Opens logout page | Pass |
-| 'Shopping bag icon'| Click | Opens Shopping bag page | Pass
+| 'Shopping bag icon'| Click | Opens Shopping bag page | Pass |
 | Main Nav |   |   |  
+| 'All products' dropdown-by price | Click | Opens Products sorted by price | Pass |
+| 'All products' dropdown-by category | Click | Opens Products sorted by category | Pass |
+| 'All products' dropdown-all products | Click | Opens all Products | Pass |
+| 'Face' dropdown-moisturiser | Click | Opens Face-moisturisers products | Pass |
+| 'Face' dropdown-cleansers | Click | Opens Face-cleansers products | Pass |
+| 'Face' dropdown-Masks and treatments | Click | Opens Face-masks and treatments products | Pass |
+| 'Face' dropdown-all face | Click | Opens all Face products | Pass |
+
+
+
+
 
 
 
