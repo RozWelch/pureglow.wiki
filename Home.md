@@ -140,6 +140,62 @@
 | 'Cancel' delete button | Click | Redirect to Products page | Pass |
 | 'Cancel' delete button | Click | Deletes product | Pass |
 | 'Cancel' delete button | Click | Success message - confirming product deleted successfully | Pass |
+| Shopping Bag |   |   |   |
+| 'Keep Shopping' button | Click | Displayed if no items are in bag | Pass |
+| 'Qty' button | Click | Increase or decrease quantity | Pass |
+| 'Qty' button  | Click | Minus button disabled if quantity is 1 | Pass |
+| 'Qty' button  | Click | Plus button disabled if quantity is 99 | Pass |
+| 'Qty' button  | Manually Input >99 | Error message appears when refresh button is clicked | Pass |
+| 'Qty' button  | Manually Input <1 | Shopping bag is emptied when refresh button is clicked | Pass |
+| 'Update' button | Click | Update bag item quantity | Pass |
+| 'Update' button | Refresh Icon button | Updated confirmation message displayed | Pass |
+| 'Remove' button | Click | Remove item from bag | Pass |
+| 'Remove' button | Click | Removed confirmation toast appears | Pass |
+| Subtotal, Bag total, Delivery cost (or free delivery spend), Grand Total | Calculated | All numbers are calculated correctly | Pass |
+| 'Keep Shopping' button | Click | Redirect to products page | Pass |
+| 'Secure Checkout' button | Click | Redirect to checkout page | Pass |
+| Checkout page |   |   |   |
+| Checkout Page | User inputs url (if bag is empty) | redirect to products page | Pass |
+| Checkout Page | User inputs url (if bag is empty) | Bag is empty message displayed | Pass |
+| Form fields(logged in user) | On load | Form pre-populated with user profile info(if already saved) | Pass |
+| Required text fields | Left blank | On submit-form doesn't submit | Pass |
+| Required text fields | Left blank | Error message on invalid field | Pass |
+| Required text fields | Whitespace only entered | On submit - forms doesn't submit | Pass |
+| Required text fields | Whitespace only entered | Error message on invalid field | Pass |
+| Required text fields | Filled in correctly | On submit - forms submits | Pass |
+| Phone number field | Left blank | On submit:form won't submit | Pass |
+| Phone number field | Left blank | Error message on invalid field | Pass |
+| Phone number field | Whitespace only entered | On submit - forms doesn't submit | Pass |
+| Phone number field | Whitespace only entered | Error message on invalid field | Pass |
+| Phone number field | Non-numeric characters entered | On submit - forms doesn't submit | Pass |
+| Phone number field | Non-numeric characters entered | Error message on invalid field | Pass |
+| Email field | Left blank | On submit - forms doesn't submit | Pass |
+| Email field | Left blank | Error message on invalid field | Pass |
+| Email field | Whitespace only entered | On submit - forms doesn't submit | Pass |
+| Email field | Whitespace only entered | Error message on invalid field | Pass |
+| Email field | Fill in correctly | On submit - forms submits | Pass |
+| 'Save to my profile' checkbox | Shown if user logged in | Shown | Pass |
+| 'Login to save this info' | Shown if user not logged in | Shown | Pass |
+| 'Save to my profile' checkbox | Checked | On submit- information saved to user profile | Pass |
+| 'Save to my profile' checkbox | Unchecked | On submit - information not saved to user profile | Pass |
+| Payment card input | Input invalid card number | Error message on field | Pass |
+| Payment card input | Input invalid date | Error message on field |  
+| 'Adjust Bag' button | Click | Redirects to bag page | Pass |
+| 'Complete Order' button(form invalid) | Click | Form doesn't submit | Pass |
+| 'Complete Order' button(form invalid) | Click | Error message on invalid fields | Pass |
+| 'Complete Order' button(form valid) | Payment successful | Loading screen displayed | Pass |
+| 'Complete Order' button(form valid) | Payment successful | Form submits | Pass |
+| 'Complete Order' button(form valid) | Payment successful | Redirect to order confirmation page | Pass |
+| 'Complete Order' button(form valid) | Logged in user | Order saved to user profile | Pass |
+| 'Complete Order' button(form valid) | Payment failed | Loading animation appears | Pass |
+| 'Complete Order' button(form valid) | Payment failed | Form doesn't submit | Pass |
+| 'Complete Order' button(form valid) | Payment failed | Error message | Pass |
+| 'Complete Order' button(form valid) | Click | Success message appears - confirming order successful message | Pass |
+| Checkout Success Page |   |   |  
+| Order Confirmation info | Displayed | Displays order details | Pass |
+| 'Back to our products' button | Click | Redirect to Products page | Pass |
+
+
 
 
 
