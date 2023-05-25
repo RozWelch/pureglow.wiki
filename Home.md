@@ -1,7 +1,7 @@
-Manual Testing
-Site Navigation
+# Manual Testing
+## Site Navigation
 | Page Element | Action | Expected Result | Pass/Fail  |
 | -- | -- | -- | -- |
-| First Element      | Click       | goes to homepage   | Pass |
-| First Element      | Click       | goes to homepage   | Pass |
+| Main header      |         |      |   |
+| pure glow logo      | Click       | goes to homepage   | Pass |
 
