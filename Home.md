@@ -114,38 +114,32 @@
 | Delete - confirm button | Click | Deletes the product | Pass |
 | Delete - confirm button | Click | Success message - 'Success, your product is deleted!' | Pass |
 | Products Management |   |   |  
-| Add a product | Superuser only | If a user that is not signed in tries to add a product (by changing the url),they are redirected to the  sign in page | Pass |
-Form Text Input (if required) | Leave blank | On Submit: Warning appears, form won't submit | Pass
-Form Text Input (if required) | Just input whitespace | On Submit: Form won't submit | Pass
-SKU | Duplicate Entry | On Submit: Warning appears, form won't submit | Pass
-Form image select button | Click | Open device storage | Pass
-Form image select button | Display | Chosen image name displayed once selected | Pass
-Form image select button | Display | Default image is used if no image is selected | Pass
-Cancel button | Click | Redirect to Home Decor page | Pass
-Add Product button(form valid) | Click | Form submit | Pass
-Add Product button(form valid) | Click | Redirect to Product detail page for new product with all information displaying correctly | Pass
-Add Product button(form valid) | Click | Success message appears informing the superuser that the product has been added | Pass
-  |   |   |  
-  |   |   |  
-Edit Product |   |   |  
-Element | Action | Expected Result | Pass/Fail
-Edit Product | Access | If a user tries to add a product (by changing the url) without being signed in they are redirected to the login page | Pass
-Edit Product | Access | If a user tries to add a product (by changing the url) without being superuser they are redirected to a custom 403 page | Pass
-Edit Product Form | Display | Form has all the fields filled out with the original content | Pass
-Edit Product Form | Image Field | Thumbnail of original image is shown | Pass
-Form Text Input (if required) | Leave blank | On Submit: Warning appears, form won't submit | Pass
-Form Text Input (if required) | Just input whitespace | On Submit: Form won't submit | Pass
-Cancel button | Click | Redirect to Home Decor page | Pass
-Submit button(form valid) | Click | Form submit | Pass
-Edit Product button(form valid) | Click | Redirect to Product detail page for new product with all information displaying correctly | Pass
-Edit Product button(form valid) | Click | Success message appears informing the superuser that the product has been updated | Pass
-  |   |   |  
-Confirm Delete Product | Action | Expected Result | Pass/Fail
-Delete Product | Access | If a user tries to Delete a product (by changing the url) without being signed in they are redirected to the login page | Pass
-Delete Product | Access | If a user tries to Delete a product (by changing the url) without being superuser they are redirected to a custom 403 page | Pass
-Confirm Delete - cancel button | Click | Redirect to home decor page | Pass
-Confirm Delete - delete button | Click | Delete product | Pass
-Confirm Delete - delete button | Click | Success message appears confirming product deleted successfully | Pass
+| Add a product | Superuser only | If a user that is logged out tries to add a product by changing the url, they are redirected to the  sign in page | Pass |
+| Required text field | Left blank | On Submit-warning message - form won't submit | Pass |
+| Required text field | Inputs whitespace | On Submit - form won't submit | Pass |
+| SKU | Duplicate sku | On Submit-warning message - form won't submit | Pass |
+| 'Select Image' button | Click | User can browse to image | Pass |
+| 'Select Image' button | Display | Image name is displayed when selected | Pass |
+| 'Select Image' button | Display | Placeholder image is used if no image selected | Pass |
+| 'Cancel' button | Click | Redirect to Products page | Pass |
+| 'Add Product' button | Click (valid form) | Form submits | Pass |
+| 'Add Product' button | Click (valid form) | Redirects to Product detail page for new product with all information displayed | Pass |
+| 'Add Product' button | Click | Success message appears informing the superuser that the product has been added | Pass |
+| Edit Product |   |   |  
+| Edit Product | Superuser only | If a user that is logged out tries to edit a product by changing the url, they are redirected to the sign in page | Pass |
+| Edit Product Form | Display | Form has all fields pre-populated with the product details  | Pass |
+| Edit Product Form | Image Field | Thumbnail of product image shown | Pass |
+| Required text field | Left blank | On Submit -warning - form won't submit | Pass |
+| Required text field | Input whitespace | On Submit- form won't submit | Pass |
+| 'Cancel' button | Click | Redirects to Products page | Pass |
+| 'Submit' | Click (valid form) | Form submit | Pass |
+| 'Edit' button | Click(valid form) | Redirect to Product detail page for new product with product information | Pass |
+| 'Edit' button | Click(valid form) | Success message- product has been updated | Pass |
+| Confirm Delete Product |   |   |   |
+| Delete Product | Superuser only | If a user that is logged out tries to delete a product by changing the url, they are redirected to the sign in page | Pass |
+| 'Cancel' delete button | Click | Redirect to Products page | Pass |
+| 'Cancel' delete button | Click | Deletes product | Pass |
+| 'Cancel' delete button | Click | Success message - confirming product deleted successfully | Pass |
 
 
 
