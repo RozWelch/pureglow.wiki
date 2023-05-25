@@ -202,20 +202,8 @@
 | All profile fields | Filled in correctly | On submit - form submits | Pass |
 | 'Update Information' button | Click | Form submits | Pass |
 | 'Update Information' button | Click | Success message - confirming profile successfully updated | Pass |
-| Previous order number | Click | Redirect to previous order page | Pass |
-| Previous order page |   |   |  
+| Past order number | Click | Redirect to previous order page | Pass |
+| Past order page |   |   |  
 | Information Displayed | Displayed | All previous order info displayed correctly | Pass |
-| Message | On load | Previous order info message appears | Pass |
+| Message | On load | Past confirmation order info message appears | Pass |
 | 'Back to Profile' button | Click | Redirect to profile page | Pass |
-
-
-
-
-
-
-
-
-
-
-
-
