@@ -56,52 +56,96 @@
 | Animated gradient on free delivery banner |  | Displays animated gradient | Pass |
 | All Auth account pages |   |   |  
 | Sign Up |   |   |  
-| Sign in link | Click | Redirect to sign in page | Pass |
-| Email field | Insert incorrect format | On submit: form won't submit | Pass |
-| Email field | Insert incorrect format | Error message displays | Pass |
-| Email field | Insert correct format | On submit: form submit | Pass |
-| Email field | Leave empty | On submit: form won't submit | Pass |
-| Email field | Insert duplicate email | On submit: form won't submit | Pass |
-| Email field | Insert duplicate email | Error message displays | Pass |
-| Email Confirmation field | Insert different email | On submit: form won't submit | Pass |
-| Email Confirmation field | Insert different email | Error message displays | Pass |
-| Username field | Leave empty/incorrect format | On submit: form won't submit | Pass |
-| Username field | Leave empty/incorrect format | Error message displays | Pass |
-| Username field | Insert correct format | On submit: form submit | Pass |
-| Username field | Insert duplicate username | On submit: form won't submit | Pass |
-| Username field | Insert duplicate username | Error message displays | Pass |
-| Password field | Insert incorrect format/length | On submit: form won't submit | Pass |
-| Password field | Insert incorrect format/length | Error message displays | Pass |
-| Password field | Passwords don't match | On submit: form won't submit | Pass |
-| Password field | Passwords don't match | Error message displays | Pass |
-| Password field | Insert correct format and passwords match | On submit: form submit | Pass |
-| Sign Up button(valid form) | Click | Form submit | Pass |
-| Sign Up button(valid form) | Click | Redirect to Verify Email Address page | Pass |
-| Sign Up button(valid form) | Click | Alert message confirming email sent appears | Pass |
-| Confirmation Email Confirm Link | Click | Open Confirm Email Address Page | Pass |
-| Confirm Button | Click | Success message confirming new user appears | Pass |
+| Sign in link | Click | Redirects to sign in page | Pass |
+| Email field | Inserted incorrect format | Form doesn't submit when submit button clicked  | Pass |
+| Email field | Inserted incorrect format | Error message displayed | Pass |
+| Email field | Inserted correct format | On submit-form submitted | Pass |
+| Email field | Left empty | On submit-form not submitted | Pass |
+| Email field | Duplicate email inserted | On submit-form not submitted | Pass |
+| Email field | Duplicate email inserted | Error message displayed | Pass |
+| Email Confirmation field | Insert different email | On submit-form not submitted | Pass |
+| Email Confirmation field | Insert different email | Error message displayed | Pass |
+| Username field | Left empty or incorrect format | On submit-form not submitted | Pass |
+| Username field | Left empty or incorrect format | Error message displayed | Pass |
+| Username field | Insert correct format | On submit-form submitted | Pass |
+| Username field | Insert duplicate username | On submit-form not submitted | Pass |
+| Username field | Insert duplicate username | Error message displayed | Pass |
+| Password field | Insert incorrect format or length | On submit-form not submitted | Pass |
+| Password field | Insert incorrect format or length | Error message displayed | Pass |
+| Password field | Passwords didn't match | On submit-form not submitted | Pass |
+| Password field | Passwords didn't match | Error message displayed | Pass |
+| Password field | Insert correct format and password matches | On submit-form submitted | Pass |
+| Sign Up button(valid form) | Click | Form submits | Pass |
+| Sign Up button(valid form) | Click | Redirect to Email verification page | Pass |
+| Sign Up button(valid form) | Click | Alert message - confirming email sent | Pass |
+| Confirmation Email confirm link | Click | Opens confirm Email address Page | Pass |
+| Confirm Button | Click | Success message - confirming new users | Pass |
 | Confirm Button | Click | Redirect to sign in page | Pass |
 | Log in |   |   |  
-| Sign up link | Click | Redirect to sign up page | Pass |
-| Username field | Leave empty | On submit: form won't submit | Pass |
-| Username field | Leave empty | Error message displays | Pass |
-| Username field | Insert wrong username | On submit: form won't submit | Pass |
-| Username field | Insert wrong username | Error message displays | Pass |
-| Password field | Leave empty | On submit: form won't submit | Pass |
-| Password field | Leave empty | Error message displays | Pass |
-| Password field | Insert wrong password | On submit: form won't submit | Pass |
-| Password field | Insert wrong password | Error message displays | Pass |
-| Login button(form valid) | Click | Form submit | Pass |
-| Login button(form valid) | Click | Redirect to home page | Pass |
-| Login button(form valid) | Click | Success message confirming login appears | Pass |
-| Forgot Password Link | Click | Redirect to Password Reset page | Pass |
-| Email field | Leave empty/incorrect format | On submit: form submit | Pass |
-| Reset My Password Button | Click | Confirmation message that email sent | Pass |
-| Password Reset Email Link | Click | Open Change Password Page | Pass |
-| Change Password Button | Click | Success message confirming Password Changed | Pass |
-| Sign Out Confirmation |   |   |  
-| Sign Out button | Click | Redirect to homepage | Pass |
-| Sign Out button | Click | Success message confirming Sign Out appears | Pass |
+| Sign up link | Click | Redirects to sign up page | Pass |
+| Username field | Left empty | On submit-form not submitted | Pass |
+| Username field | Left empty | Error message displayed | Pass |
+| Username field | Insert wrong username | On submit-form not submitted | Pass |
+| Username field | Insert wrong username | Error message displayed | Pass |
+| Password field | Left empty | On submit-form not submitted | Pass |
+| Password field | Left empty | Error message displayed | Pass |
+| Password field | Wrong password entered | On submit-form not submitted | Pass |
+| Password field | Wrong password entered | Error message displayed | Pass |
+| Login button(form valid) | Click | Form submits | Pass |
+| Login button(form valid) | Click | Redirects to home page | Pass |
+| Login button(form valid) | Click | Success message - confirming login | Pass |
+| Forgot password link | Click | Redirects to password reset page | Pass |
+| Email field | Leave empty or incorrect format | On submit-form not submitted | Pass |
+| Reset password button | Click | Confirmation message - email sent | Pass |
+| Password reset Email link | Click | Opens change password page | Pass |
+| Change Password button | Click | Success message - confirming Password changed | Pass |
+| Sign out Confirmation |   |   |  
+| Sign out button | Click | Redirects to homepage | Pass |
+| Sign out button | Click | Success message -confirming signed out | Pass |
+| All Products page |   |   |  
+| 'Sort By' selector(price/name/category) | Click | Orders products correctly | Pass |
+| Product selected by a category | Displayed | Category name(s) shown under heading | Pass |
+| Number of products | Displayed | Displays the correct number of products on page | Pass |
+| Product Image | Hover | Changes image opacity | Pass |
+| Product Card | Click | Redirects to product's details page | Pass |
+| If superuser: Edit link | Click | Redirects to edit product page | Pass |
+| If superuser: Delete link | Click | Opens delete confirmation page | Pass |
+| Delete cancel button | Click | Redirect to Products page | Pass |
+| Delete - confirm button | Click | Deletes the product | Pass |
+| Delete - confirm button | Click | Success message - 'Success, your product is deleted!' | Pass |
+| Products Management |   |   |  
+| Add a product | Superuser only | If a user that is not signed in tries to add a product (by changing the url),they are redirected to the  sign in page | Pass |
+Form Text Input (if required) | Leave blank | On Submit: Warning appears, form won't submit | Pass
+Form Text Input (if required) | Just input whitespace | On Submit: Form won't submit | Pass
+SKU | Duplicate Entry | On Submit: Warning appears, form won't submit | Pass
+Form image select button | Click | Open device storage | Pass
+Form image select button | Display | Chosen image name displayed once selected | Pass
+Form image select button | Display | Default image is used if no image is selected | Pass
+Cancel button | Click | Redirect to Home Decor page | Pass
+Add Product button(form valid) | Click | Form submit | Pass
+Add Product button(form valid) | Click | Redirect to Product detail page for new product with all information displaying correctly | Pass
+Add Product button(form valid) | Click | Success message appears informing the superuser that the product has been added | Pass
+  |   |   |  
+  |   |   |  
+Edit Product |   |   |  
+Element | Action | Expected Result | Pass/Fail
+Edit Product | Access | If a user tries to add a product (by changing the url) without being signed in they are redirected to the login page | Pass
+Edit Product | Access | If a user tries to add a product (by changing the url) without being superuser they are redirected to a custom 403 page | Pass
+Edit Product Form | Display | Form has all the fields filled out with the original content | Pass
+Edit Product Form | Image Field | Thumbnail of original image is shown | Pass
+Form Text Input (if required) | Leave blank | On Submit: Warning appears, form won't submit | Pass
+Form Text Input (if required) | Just input whitespace | On Submit: Form won't submit | Pass
+Cancel button | Click | Redirect to Home Decor page | Pass
+Submit button(form valid) | Click | Form submit | Pass
+Edit Product button(form valid) | Click | Redirect to Product detail page for new product with all information displaying correctly | Pass
+Edit Product button(form valid) | Click | Success message appears informing the superuser that the product has been updated | Pass
+  |   |   |  
+Confirm Delete Product | Action | Expected Result | Pass/Fail
+Delete Product | Access | If a user tries to Delete a product (by changing the url) without being signed in they are redirected to the login page | Pass
+Delete Product | Access | If a user tries to Delete a product (by changing the url) without being superuser they are redirected to a custom 403 page | Pass
+Confirm Delete - cancel button | Click | Redirect to home decor page | Pass
+Confirm Delete - delete button | Click | Delete product | Pass
+Confirm Delete - delete button | Click | Success message appears confirming product deleted successfully | Pass
 
 
 
