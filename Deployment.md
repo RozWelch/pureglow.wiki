@@ -22,15 +22,15 @@ Locate the repository at this link LINK
 * Select the Settings tab
 * Click Reveal Config Vars SCREENSHOT
 * Add Config Vars settings and values as below:
-* AWS_ACCESS_KEY_ID From: AWS - CSV file
-* AWS_SECRET_ACCESS_KEY From: AWS - CSV file
-* DATABASE_URL From: Elephant Postgres
+* AWS_ACCESS_KEY_ID From: AWS - CSV file - see AWS section below
+* AWS_SECRET_ACCESS_KEY From: AWS - CSV file - see AWS section below
+* DATABASE_URL From: ElephantSQL Postgres - see ElephantSQL section
 * EMAIL_HOST_PASS From: Password from email client
 * EMAIL_HOST_USER From: Site's email address
 * SECRET_KEY From: Random key generated with secret key generator LINK
-* STRIPE_PUBLIC_KEY From: Stripe Dashboard /Developers tab /API Keys /Publishable key
-* STRIPE_SECRET_KEY From: Stripe Dashboard /Developers tab /API Keys /Secret key
-* STRIPE_WH_SECRET From: Stripe Dashboard /Developers tab /Webhooks /site endpoint /Signing secret
+* STRIPE_PUBLIC_KEY From the Developers tab on Stripe - API Keys /Publishable key
+* STRIPE_SECRET_KEY From the Developers tab on Stripe - API Keys /Secret key
+* STRIPE_WH_SECRET From the Developers tab on Stripe - Webhooks /site endpoint /Signing secret
 * USE_AWS Set to: True when AWS is set up
 
 * Next, scroll down to the Buildpack section click Add Buildpack select python and click Save Changes
@@ -82,7 +82,7 @@ Actions: GetObject
 ARN: Bucket ARN (copied from S3 Bucket page)
 * Click 'Add Statement'
 * Click 'Generate Policy'
-* Copy the policy from the popup that appears
+* Copy the policy from the popup
 * Paste the generated policy into the Permissions > Bucket Policy area
 * Add '/*' at the end of the 'Resource' key, and save
 * Go to the 'Access Control List' section click edit and enable List for Everyone (public access) and accept the warning
