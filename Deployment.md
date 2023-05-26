@@ -38,6 +38,17 @@ Locate the repository at this link LINK
 * NB: Ensure in Django settings, DEBUG is False
 * Click 'Enable Automatic Deploys' if you wish to automatically deploy when you push updates to Github
 
+# Setting up your ElephantSQL database
+* Login or create and account on https://www.elephantsql.com/
+* Click 'Create new instance' green button on top right
+* Give your project a name
+* Select the 'Tiny Turtle (free)' plan
+* Click the green button on bottom right
+* Select your region
+* Click the 'Review' green button on bottom right
+* If all details are correct, click green 'Create instance' button on bottom right
+* Go to your 'Details' tab to find the URL for your database LINK
+
 # Setting up your AWS S3 Bucket (Image storage)
 * Login or create an AWS account
 * On the AWS Management Console, Services tab - search 'S3' and select
@@ -75,3 +86,4 @@ ARN: Bucket ARN (copied from S3 Bucket page)
 * Paste the generated policy into the Permissions > Bucket Policy area
 * Add '/*' at the end of the 'Resource' key, and save
 * Go to the 'Access Control List' section click edit and enable List for Everyone (public access) and accept the warning
+
